@@ -7,3 +7,5 @@ subteam: "automation"
 header: "Live Camera Feed for Remote Inspection of Plants"
 ---
 testing testing please ignore
+
+![testingimage](/images/camera_uploads)
